@@ -1,18 +1,26 @@
-<h4> Hello Folks </h4>
-<h2>Myself Mohan Kumar Sagadevan</h2>
+# Mohan Kumar Sagadevan
 
-<h3> 👨🏻‍💻 About Me </h3>
+I’m a **Senior Software Engineer at Cisco** with **8+ years of experience** building backend services and distributed systems. I build AI agents that connect language models to tools and enterprise systems, with a focus on making those applications reliable in production.
 
-- 🤔 &nbsp; Exploring new technologies and developing Full Stack projects
-- 💼 &nbsp; Software Engineer with 7+ years of experience in Java and Backend development
+[Website](https://mohankumar27.github.io/) · [Blog](https://mohankumar27.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/mohan-kumar-sagadevan) · [X](https://www.x.com/pandas_6)
 
-<br/>
+## What I build
 
-<h3> 🤝🏻 Connect with Me </h3>
+- **Production triage in Webex.** I built a personal assistant that uses Model Context Protocol (MCP) servers and skills to help engineers investigate production issues directly from chat.
+- **Backend modernization.** I helped migrate service adapters from a monolith to microservices, cutting deployment times by 60%.
 
-<p align="center">
-<a href="https://www.linkedin.com/in/mohan-kumar-sagadevan/"><img alt="LinkedIn" src="https://img.shields.io/badge/Mohan%20Kumar%20Sagadevan-Connect-blue?logo=linkedin"></a>
-<a href="mailto:mohankumar27197@gmail.com"><img alt="Email" src="https://img.shields.io/badge/mohankumar27197%40gmail.com-Connect-red?logo=gmail"></a>
-</p>
+## Code and writing
 
-⭐️ From [Mohan Kumar Sagadevan](https://github.com/mohankumar27)
+- **[Spring AI 101](https://mohankumar27.github.io/blog/series/spring-ai-101/)** covers tool calling, retrieval, and evaluation in Spring Boot. [Example code](https://github.com/mohankumar27/spring_ai_101)
+- **[LangChain4j 101](https://mohankumar27.github.io/blog/series/langchain4j-101/)** follows Java assistants from chat memory and tools through guardrails and agent workflows. [Example code](https://github.com/mohankumar27/langchain4j_101)
+- **[Apache Flink](https://mohankumar27.github.io/blog/series/apache-flink/)** is a guide to stream processing, including windows, event time, state, and connectors.
+
+For a shorter path through the AI material, start with the [AI agents articles](https://mohankumar27.github.io/blog/topics/ai-agents/).
+
+## Tools I work with
+
+| Area | Tools |
+| --- | --- |
+| Backend and distributed systems | Java, Spring Boot, Hibernate |
+| AI projects | Python, LangGraph, Spring AI, LangChain4j, MCP |
+| Cloud and streaming | AWS, Azure, Kubernetes, Docker, Apache Flink |
