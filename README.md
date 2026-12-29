@@ -2,7 +2,7 @@
 
 I’m a **Senior Software Engineer at Cisco** with 8+ years of experience in backend engineering and distributed systems. I build AI agents and write about tool calling, retrieval, and agent orchestration.
 
-[Website](https://mohankumar27.github.io/) · [Blog](https://mohankumar27.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/mohan-kumar-sagadevan) · [X](https://www.x.com/pandas_6)
+[Website](https://mohankumar27.github.io/) · [Blog](https://mohankumar27.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/mohan-kumar-sagadevan) · [X](https://www.x.com/pandas_6) · [LeetCode](https://leetcode.com/u/mohankumar27197/)
 
 ## Code and writing
 
